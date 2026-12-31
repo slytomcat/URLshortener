@@ -1,6 +1,6 @@
 module github.com/slytomcat/URLshortener
 
-go 1.24.0
+go 1.25.0
 
 require (
 	github.com/go-redis/redis/v7 v7.4.1
@@ -14,6 +14,6 @@ require (
 	github.com/onsi/gomega v1.27.10 // indirect
 	github.com/pmezard/go-difflib v1.0.0 // indirect
 	golang.org/x/sys v0.12.0 // indirect
-	golang.org/x/text v0.13.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
